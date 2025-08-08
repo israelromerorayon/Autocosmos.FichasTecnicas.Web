@@ -1,0 +1,580 @@
+﻿@{
+    ViewData["Title"] = "Ficha Técnica";
+}
+
+<div class="container">
+    <div class="g-brd-y g-brd-gray-light-v4 g-pt-100 g-pb-70">
+        <h2 class="h4 mb-3">Ficha Técnica</h2>
+    </div>
+    <div id="shortcode11">
+        <div class="shortcode-html">
+            <div id="accordion-11" class="u-accordion u-accordion-bg-primary u-accordion-color-white" role="tablist" aria-multiselectable="true">
+                <!-- Card -->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-01" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-01"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="true"
+                               aria-controls="accordion-11-body-01">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Motor
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-01" class="collapse show" role="tabpanel" aria-labelledby="accordion-11-heading-01">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <!-- Table Striped Rows -->
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Motor"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                            <!-- End Table Striped Rows -->
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+                <!-- Card -->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-02" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="collapsed d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-02"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="false"
+                               aria-controls="accordion-11-body-02">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Performance
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-02" class="collapse" role="tabpanel" aria-labelledby="accordion-11-heading-02">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Performance"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+                <!-- Card -->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-03" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="collapsed d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-03"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="false"
+                               aria-controls="accordion-11-body-03">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Transmisión y Chasis
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-03" class="collapse" role="tabpanel" aria-labelledby="accordion-11-heading-03">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Transmision_y_Chasis"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+                <!-- Card -->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-04" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="collapsed d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-04"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="false"
+                               aria-controls="accordion-11-body-03">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Medidas y Capacidades
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-04" class="collapse" role="tabpanel" aria-labelledby="accordion-11-heading-04">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Medidas_y_Capacidades"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+                <!-- Card -->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-05" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="collapsed d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-05"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="false"
+                               aria-controls="accordion-11-body-03">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Equipamiento
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-05" class="collapse" role="tabpanel" aria-labelledby="accordion-11-heading-05">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Equipamiento"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+                <!-- Card Confort-->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-06" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="collapsed d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-06"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="false"
+                               aria-controls="accordion-11-body-03">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Confort
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-06" class="collapse" role="tabpanel" aria-labelledby="accordion-11-heading-06">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Confort"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+                <!-- Card -->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-07" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="collapsed d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-07"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="false"
+                               aria-controls="accordion-11-body-03">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Seguridad
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-07" class="collapse" role="tabpanel" aria-labelledby="accordion-11-heading-07">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Seguridad"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+                <!-- Card -->
+                <div class="card g-brd-none rounded-0 g-mb-15">
+                    <div id="accordion-11-heading-08" class="u-accordion__header g-pa-0" role="tab">
+                        <h5 class="mb-0">
+                            <a class="collapsed d-block g-color-main g-text-underline--none--hover g-brd-around g-brd-gray-light-v4 g-rounded-5 g-pa-10-15" href="#accordion-11-body-08"
+                               data-toggle="collapse"
+                               data-parent="#accordion-11"
+                               aria-expanded="false"
+                               aria-controls="accordion-11-body-03">
+                                <span class="u-accordion__control-icon g-mr-10">
+                                    <i class="fa fa-angle-down"></i>
+                                    <i class="fa fa-angle-up"></i>
+                                </span>
+                                Comunicación y entretenimiento
+                            </a>
+                        </h5>
+                    </div>
+                    <div id="accordion-11-body-08" class="collapse" role="tabpanel" aria-labelledby="accordion-11-heading-08">
+                        <div class="u-accordion__body g-color-gray-dark-v5">
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+
+                                    <tbody>
+                                        @foreach (var item in Model.Categorias["Comunicacion_y_entretenimiento"])
+                                        {
+                                            <tr>
+                                                <td>@item.Key</td>
+                                                <td>@item.Value</td>
+                                            </tr>
+                                        }
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Card -->
+
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End Ficha Tecnica -->
+<!-- Review -->
+<div class="container">
+    <div class="g-brd-y g-brd-gray-light-v4 g-py-100">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <h2 class="h4 mb-5">Contactanos</h2>
+
+
+                <!-- Comment Form -->
+                <form>
+                    <div class="row">
+                        <div class="col-md-6 form-group g-mb-30">
+                            <input class="form-control g-color-black g-bg-white g-bg-white--focus g-brd-gray-light-v3 g-brd-primary--focus rounded-3 g-py-13 g-px-15" type="text" placeholder="First name">
+                        </div>
+
+                        <div class="col-md-6 form-group g-mb-30">
+                            <input class="form-control g-color-black g-bg-white g-bg-white--focus g-brd-gray-light-v3 g-brd-primary--focus rounded-3 g-py-13 g-px-15" type="email" placeholder="Email">
+                        </div>
+                    </div>
+                </form>
+                <!-- End Comment Form -->
+
+                <div class="g-mb-30">
+                    <textarea class="form-control g-color-black g-bg-white g-bg-white--focus g-brd-gray-light-v3 g-brd-primary--focus g-resize-none rounded-3 g-py-13 g-px-15" rows="12" placeholder="Your message"></textarea>
+                </div>
+
+                <div class="row align-items-center">
+                    <div class="col-5 col-sm-4 col-md-3">
+                        <button class="btn u-btn-primary g-font-size-12 text-uppercase g-py-15 g-px-25" type="submit" role="button">Add Comment</button>
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="col-5 col-sm-4 col-md-3">
+                        <h3 class="h6 mb-1">Rate:</h3>
+
+                        <ul class="js-rating u-rating-v1 g-font-size-20 g-color-gray-light-v3 mb-0" data-hover-classes="g-color-primary">
+                            <li class="g-color-primary g-line-height-1_4 click">
+                                <i class="fa fa-star"></i>
+                            </li>
+                            <li class="g-color-primary g-line-height-1_4 click">
+                                <i class="fa fa-star"></i>
+                            </li>
+                            <li class="g-color-primary g-line-height-1_4 click">
+                                <i class="fa fa-star"></i>
+                            </li>
+                            <li class="g-color-primary g-line-height-1_4 click">
+                                <i class="fa fa-star"></i>
+                            </li>
+                            <li class="g-line-height-1_4">
+                                <i class="fa fa-star"></i>
+                            </li>
+                        </ul>
+                        <!-- End Rating -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- End Review -->
+<!-- Products -->
+<div class="container g-pt-100 g-pb-70">
+    <div class="text-center mx-auto g-max-width-600 g-mb-50">
+        <h2 class="g-color-black mb-4">Vehiculos Similares</h2>        
+    </div>
+
+    <!-- Products -->
+    <div class="row">
+        <div class="col-6 col-lg-3 g-mb-30">
+            <!-- Product -->
+            <figure class="g-pos-rel g-mb-20">
+                <img class="img-fluid" src="~/assets/img-temp/480x700/Nissan.webp" alt="Image Description">                
+                </span>
+                <a class="u-link-v2" href="page-single-product-main.html"></a>
+            </figure>
+
+            <div class="media">
+                <!-- Product Info -->
+                <div class="d-flex flex-column">
+                    <a class="u-link-v4 g-color-black g-color-primary--hover" href="#!">
+                        BMW
+                    </a>
+                    <h4 class="h4 g-color-black mb-1">
+                        <a class="u-link-v5 g-color-black g-color-primary--hover" href="#!">
+                            Serie 3
+                        </a>
+                    </h4>
+
+                    <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                        2019  |  44400 KM
+                    </a>
+
+                    <i class="icon-hotel-restaurant-112 u-line-icon-pro">
+                        <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                            Zapopan
+                        </a>
+                    </i>
+
+                    <span class="d-block g-color-black g-font-size-35">$352.00</span>
+                </div>
+                <!-- End Product Info -->
+                <!-- Products Icons -->
+                <ul class="list-inline media-body text-right">
+                    <li class="list-inline-item align-middle mx-0">
+                        <a class="u-icon-v1 u-icon-size--sm g-color-gray-dark-v5 g-color-primary--hover g-font-size-15 rounded-circle" href="#!"
+                           data-toggle="tooltip"
+                           data-placement="top"
+                           title="Agregar a favoritos">
+                            <i class="icon-medical-022 u-line-icon-pro"></i>
+                        </a>
+                    </li>
+                </ul>
+                <!-- End Products Icons -->
+            </div>
+            <!-- End Product -->
+        </div>
+        <div class="col-6 col-lg-3 g-mb-30">
+            <!-- Product -->
+            <figure class="g-pos-rel g-mb-20">
+                <img class="img-fluid" src="~/assets/img-temp/480x700/Naranja.webp" alt="Image Description">
+                </span>
+                <a class="u-link-v2" href="page-single-product-main.html"></a>
+            </figure>
+
+            <div class="media">
+                <!-- Product Info -->
+                <div class="d-flex flex-column">
+                    <a class="u-link-v4 g-color-black g-color-primary--hover" href="#!">
+                        BMW
+                    </a>
+                    <h4 class="h4 g-color-black mb-1">
+                        <a class="u-link-v5 g-color-black g-color-primary--hover" href="#!">
+                            Serie 3
+                        </a>
+                    </h4>
+
+                    <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                        2019  |  44400 KM
+                    </a>
+
+                    <i class="icon-hotel-restaurant-112 u-line-icon-pro">
+                        <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                            Zapopan
+                        </a>
+                    </i>
+
+                    <span class="d-block g-color-black g-font-size-35">$352.00</span>
+                </div>
+                <!-- End Product Info -->
+                <!-- Products Icons -->
+                <ul class="list-inline media-body text-right">
+                    <li class="list-inline-item align-middle mx-0">
+                        <a class="u-icon-v1 u-icon-size--sm g-color-gray-dark-v5 g-color-primary--hover g-font-size-15 rounded-circle" href="#!"
+                           data-toggle="tooltip"
+                           data-placement="top"
+                           title="Agregar a favoritos">
+                            <i class="icon-medical-022 u-line-icon-pro"></i>
+                        </a>
+                    </li>
+                </ul>
+                <!-- End Products Icons -->
+            </div>
+            <!-- End Product -->
+        </div>
+
+        <div class="col-6 col-lg-3 g-mb-30">
+            <!-- Product -->
+            <figure class="g-pos-rel g-mb-20">
+                <img class="img-fluid" src="~/assets/img-temp/480x700/Azulito.webp" alt="Image Description">
+                <a class="u-link-v2" href="page-single-product-main.html"></a>
+            </figure>
+
+            <div class="media">
+                <!-- Product Info -->
+                <div class="d-flex flex-column">
+                    <a class="u-link-v4 g-color-black g-color-primary--hover" href="#!">
+                        BMW
+                    </a>
+                    <h4 class="h4 g-color-black mb-1">
+                        <a class="u-link-v5 g-color-black g-color-primary--hover" href="#!">
+                            Serie 3
+                        </a>
+                    </h4>
+
+                    <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                        2019  |  44400 KM
+                    </a>
+
+                    <i class="icon-hotel-restaurant-112 u-line-icon-pro">
+                        <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                            Zapopan
+                        </a>
+                    </i>
+
+                    <span class="d-block g-color-black g-font-size-35">$352.00</span>
+                </div>
+                <!-- End Product Info -->
+                <!-- Products Icons -->
+                <ul class="list-inline media-body text-right">
+                    <li class="list-inline-item align-middle mx-0">
+                        <a class="u-icon-v1 u-icon-size--sm g-color-gray-dark-v5 g-color-primary--hover g-font-size-15 rounded-circle" href="#!"
+                           data-toggle="tooltip"
+                           data-placement="top"
+                           title="Agregar a favoritos">
+                            <i class="icon-medical-022 u-line-icon-pro"></i>
+                        </a>
+                    </li>
+                </ul>
+                <!-- End Products Icons -->
+            </div>
+            <!-- End Product -->
+        </div>
+
+        <div class="col-6 col-lg-3 g-mb-30">
+            <!-- Product -->
+            <figure class="g-pos-rel g-mb-20">
+                <img class="img-fluid" src="~/assets/img-temp/480x700/img11.webp" alt="Image Description">
+                <a class="u-link-v2" href="page-single-product-main.html"></a>
+            </figure>
+
+            <div class="media">
+                <!-- Product Info -->
+                <div class="d-flex flex-column">
+                    <a class="u-link-v4 g-color-black g-color-primary--hover" href="#!">
+                        BMW
+                    </a>
+                    <h4 class="h4 g-color-black mb-1">
+                        <a class="u-link-v5 g-color-black g-color-primary--hover" href="#!">
+                            Serie 3
+                        </a>
+                    </h4>
+
+                    <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                        2019  |  44400 KM
+                    </a>
+
+                    <i class="icon-hotel-restaurant-112 u-line-icon-pro">
+                        <a class="d-inline-block g-color-gray-dark-v5 g-font-size-13" href="#!">
+                            Zapopan
+                        </a>
+                    </i>
+
+                    <span class="d-block g-color-black g-font-size-35">$352.00</span>
+                </div>
+                <!-- End Product Info -->
+                <!-- Products Icons -->
+                <ul class="list-inline media-body text-right">
+                    <li class="list-inline-item align-middle mx-0">
+                        <a class="u-icon-v1 u-icon-size--sm g-color-gray-dark-v5 g-color-primary--hover g-font-size-15 rounded-circle" href="#!"
+                           data-toggle="tooltip"
+                           data-placement="top"
+                           title="Agregar a favoritos">
+                            <i class="icon-medical-022 u-line-icon-pro"></i>
+                        </a>
+                    </li>
+                </ul>
+                <!-- End Products Icons -->
+            </div>
+            <!-- End Product -->
+        </div>
+    </div>
+    <!-- End Products -->
+</div>
+<!-- End Products -->
+<!-- Call to Action -->
+<!-- End Call to Action -->
